@@ -1,0 +1,49 @@
+{
+ "intents":[
+
+  {
+   "tag":"leave_policy",
+   "patterns":[
+    "leave policy",
+    "how many leaves",
+    "casual leave",
+    "leave details"
+   ],
+
+   "responses":[
+    "Employees get 12 casual leaves per year.",
+    "The company provides 12 casual leaves annually."
+   ]
+  },
+
+  {
+   "tag":"working_hours",
+
+   "patterns":[
+    "working hours",
+    "office time",
+    "shift timing"
+   ],
+
+   "responses":[
+    "Working hours are 9 AM to 5 PM.",
+    "Office timing is 9 AM to 5 PM Monday to Friday."
+   ]
+  },
+
+  {
+   "tag":"it_support",
+
+   "patterns":[
+    "it support",
+    "computer problem",
+    "system issue"
+   ],
+
+   "responses":[
+    "Please contact IT support at it-support@company.com."
+   ]
+  }
+
+ ]
+}
