@@ -19,6 +19,8 @@ This chatbot is built using **Python, Flask, HTML, CSS, and JSON**.
 
 ## 🏗 Project Structure
 
+```
+
 AI-chatbot/
 │
 ├── backend/
@@ -41,6 +43,7 @@ AI-chatbot/
 ├── requirements.txt
 │
 └── README.md
+```
 
 ---
 
